@@ -1,0 +1,86 @@
+#pass_toggler {
+  background-color: #CAC9C9;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#pass_toggler.dark_body {
+  background-color: black;
+  color: #fff;
+}
+
+#pass_toggler input {
+  border: none;
+  outline: none;
+  padding: 16px 30px;
+  font-size: 16px;
+  border-radius: 8px 0 0 8px;
+}
+
+#pass_toggler .btns {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+}
+
+#pass_toggler .btns button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: #6c5ce7;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+    border-radius: 0 8px 8px 0;
+
+}
+
+.btn_down {
+  transform: translateY(100%);
+}
+.btn_up.active {
+  transform: translateY(0);
+}
+
+.btn_down.active {
+  transform: translateY(0);
+} 
+.dark_toggle {
+position: fixed;
+bottom: 30px;
+right: 30px;
+width: 50px;
+height: 50px;
+border-radius: 50px;
+border: 1px solid #fff;
+overflow: hidden;
+}
+.dark_toggle button {
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0,4s ease-in-out;
+}
+.dark_toggle button:last-child{
+  background-color: black;
+  color: #fff;
+}
+
+.dark_toggle .sun.text{
+  transform: translateY(-100%);
+}
+
+.dark_toggle .moon.text{
+  transform: translateY(-100%);
+}
